@@ -1,16 +1,18 @@
-## Hi there 👋
+# Morning, I'm CyanFalcon94 ✨
 
-<!--
-**CyanFalcon94/CyanFalcon94** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS student · JavaScript & Node.js
 
-Here are some ideas to get you started:
+**Any fun fact?**
+I prefer tabs, but I will not fight you about it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves surfing. Usually outside when the weather cooperates.
+
+**What do you do?**
+I'm a CS student. Weekend hacker. Based in Austin, USA.
+
+**What do you work with?**
+`Lua` · `TypeScript & Next.js` · `Zig` · `TypeScript` · `Python & PyTorch` · `Python & FastAPI`.
+
+**What are you interested in?**
+Mostly CSS, type systems and type systems.
